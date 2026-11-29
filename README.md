@@ -1,7 +1,7 @@
 <h1>rvrsdev</h1>
 <img src="godot_emoji_14.png" height="50"/>
 
-Fellow Godot Engine and Linux enjoyer. Also interested in music and web development. <br/> Currently working on <a target="_blank" href="https://riked.pl">riked.pl</a>
+Fellow Godot Engine and Linux enjoyer. Also interested in music and web development. <br/>
 
 <h2>Projects</h2>
 <p>
@@ -15,9 +15,6 @@ Fellow Godot Engine and Linux enjoyer. Also interested in music and web developm
 <p>
   <a target="_blank" href="https://play.google.com/store/apps/details?id=com.riverstudio.bodegacat">Bodega Cat</a> - immersive shop management simulator set up NYC with a friendly cat companion. Available on Google Play.
    Made with Godot Engine 4. <br> 
-  <a href="https://github.com/ShadowAngel27">
-  <img height="20" src="https://img.shields.io/badge/Co--authored%20with-ShadowAngel27-1c1f24?style=for-the-badge&logo=github&logoColor=white"
-     alt="Co-authored with overlord-repo" />
 </p>
 
 <p>
